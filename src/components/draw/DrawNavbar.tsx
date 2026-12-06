@@ -76,9 +76,6 @@ export function DrawNavbar() {
         <div className="flex items-center gap-6">
           <Link href="/" className="inline-flex items-center gap-2">
             <Apearix />
-            <span className="rounded-full border border-border-accent bg-primary-light px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-primary">
-              Draw
-            </span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-1 text-sm font-medium">

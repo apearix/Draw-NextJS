@@ -9,9 +9,6 @@ export function DrawFooter() {
           <div className="md:col-span-2 space-y-3">
             <Link href="/" className="inline-flex items-center gap-2">
               <ApearixWhite />
-              <span className="rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#C4B5FD]">
-                Draw
-              </span>
             </Link>
             <p className="max-w-md text-sm text-gray-400 leading-relaxed">
               Open-source, XSS-sanitized SVG illustrations for developers and SaaS teams. Pick your brand color once and copy clean SVG, React JSX, or high-res PNGs in one click.
